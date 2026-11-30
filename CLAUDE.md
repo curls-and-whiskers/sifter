@@ -150,6 +150,13 @@ sources:
 - `_layouts/` (`default`, `meal`, `recipe`), `_includes/`, `assets/css/site.css`,
   `assets/js/sifter.js` — design and logic. Not touched day-to-day.
 
+### Design rules
+- Fonts: **Neuton** (headings, `--font-head`) and **Figtree** (body, `--font-body`),
+  set in `assets/css/site.css` and loaded in `_layouts/default.html`.
+- **Never use Bricolage Grotesque**, and don't fall back to a stock "Claude look" serif.
+  Only change fonts when the owner asks.
+- Primary color is lavender `#AA9ABA`; the palette lives in `:root` in `site.css`.
+
 ## Interpreting requests (examples)
 
 | Owner says | You do |

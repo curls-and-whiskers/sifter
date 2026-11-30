@@ -20,7 +20,7 @@
 
   --radius: 16px;
   --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-head: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
+  --font-head: "Neuton", Georgia, serif;
 }
 
 * { box-sizing: border-box; }
@@ -38,7 +38,7 @@ a:hover { color: var(--ink); }
 h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; letter-spacing: -0.01em; font-weight: 700; }
 h1 { font-size: 2rem; margin: 0.25rem 0 1rem; }
 h2 { font-size: 1.3rem; margin: 2rem 0 0.75rem; }
-h3 { font-size: 1.05rem; margin: 0 0 0.4rem; font-weight: 500; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; font-weight: 400; }
 .muted { color: var(--ink-soft); }
 .small { font-size: 0.88rem; }
 .lede { font-size: 1.1rem; color: var(--ink-soft); margin-top: -0.25rem; }
@@ -136,7 +136,7 @@ body.nav-open .sidebar {
   border-radius: var(--radius); padding: 1.1rem 1.25rem; color: var(--blue-deep);
 }
 .today-main { margin: 0; font-size: 1.25rem; line-height: 1.4; }
-.today-main strong, .today-main a { font-family: var(--font-head); font-weight: 700; color: var(--blue-deep); }
+.today-main strong, .today-main a { font-family: var(--font-head); font-weight: 700; font-size: 1.12em; color: var(--blue-deep); }
 .today-note { margin: 0.4rem 0 0; }
 .source { margin: 0.5rem 0 0; font-size: 0.88rem; color: #51698A; }
 .today-box.is-empty { background: var(--apricot-mist); border-color: #F0DCC6; border-left-color: var(--apricot); color: #6E4E30; }

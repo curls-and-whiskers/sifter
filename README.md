@@ -20,7 +20,7 @@ _data/meal_types.yml    meal types and blue-box wording
 _recipes/*.md           one recipe per file -> /eat/recipes/<slug>/
 eat/...                 page shells (Eat, each meal, shopping, recipes)
 _layouts/ _includes/    templates
-assets/css/site.css     design (lavender #AA9ABA palette; Bricolage Grotesque + Figtree)
+assets/css/site.css     design (lavender #AA9ABA palette; Neuton headings + Figtree body)
 assets/js/sifter.js     mobile menu + "today" meal logic
 ```
 
