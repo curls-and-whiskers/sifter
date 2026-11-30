@@ -1,0 +1,13 @@
+---
+layout: default
+title: Gotta eat
+section: eat
+updated: 2026-11-30
+---
+<h1>What you looking for?</h1>
+<div class="big-buttons">
+  {%- assign eat = site.data.nav | where: "key", "eat" | first -%}
+  {%- for c in eat.children %}
+  <a class="big-btn" href="{{ c.url | relative_url }}">{{ c.title }}</a>
+  {%- endfor %}
+</div>

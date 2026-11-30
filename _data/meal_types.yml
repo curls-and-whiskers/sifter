@@ -1,0 +1,6 @@
+# The meal types used by _data/meals.json. "phrase" fills the blue box; ___ is replaced by the meal.
+- { key: breakfast, title: Breakfast, phrase: "You're having ___ for breakfast today" }
+- { key: lunch,     title: Lunch,     phrase: "You're having ___ for lunch today" }
+- { key: dinner,    title: Dinner,    phrase: "You're having ___ for dinner today" }
+- { key: snack,     title: Snack,     phrase: "Today's snack is ___" }
+- { key: misc,      title: Misc,      phrase: "Today's misc: ___" }

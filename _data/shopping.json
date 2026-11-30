@@ -1,0 +1,17 @@
+{
+  "updated": "2026-11-30",
+  "stores": {
+    "Target": [
+      { "name": "Caesar salad kit", "qty": "6 bags" },
+      { "name": "Extra-firm tofu", "qty": "2 blocks" }
+    ],
+    "Costco": [
+      { "name": "Rotisserie chicken" }
+    ],
+    "Walmart": [],
+    "Nugget": [
+      { "name": "Eggs", "qty": "1 dozen", "note": "pasture-raised if they have them" }
+    ],
+    "Weee": []
+  }
+}

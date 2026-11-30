@@ -1,0 +1,55 @@
+---
+layout: default
+title: Shopping list
+section: eat
+crumb: { title: Gotta eat, url: /eat/ }
+data: [shopping, purchased]
+---
+<h1>Shopping list</h1>
+
+{%- assign total = 0 -%}
+{%- for store in site.data.shopping.stores -%}{%- assign total = total | plus: store[1].size -%}{%- endfor %}
+{%- if total == 0 %}
+<p class="empty">The list is empty. Tell Claude what you need.</p>
+{%- endif %}
+
+<div class="stores">
+{%- for store in site.data.shopping.stores %}
+  {%- assign items = store[1] -%}
+  <section class="store{% if items.size == 0 %} store--empty{% endif %}" id="{{ store[0] | slugify }}">
+    <h2>{{ store[0] }} <span class="count">{{ items.size }}</span></h2>
+    {%- if items.size > 0 %}
+    <ul class="items">
+      {%- for it in items %}
+      <li>
+        <span class="item-name">{{ it.name }}</span>
+        {%- if it.qty %} <span class="qty">{{ it.qty }}</span>{% endif %}
+        {%- if it.note %}<span class="note">{{ it.note }}</span>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p class="muted small">Nothing needed.</p>
+    {%- endif %}
+  </section>
+{%- endfor %}
+</div>
+
+<h2 class="section-title">Recently purchased</h2>
+{%- assign recent = site.data.purchased.purchases | sort: "date" | reverse -%}
+{%- if recent.size == 0 %}
+<p class="muted">Nothing yet.</p>
+{%- else %}
+<div class="purchased">
+  {%- for p in recent limit: 12 %}
+  <section class="trip">
+    <h3>{{ p.date | date: "%a, %b %-d" }} <span class="muted">· {{ p.store }}</span></h3>
+    <ul>
+      {%- for it in p.items %}
+      <li>{{ it.name }}{% if it.qty %} <span class="qty">{{ it.qty }}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>
+{%- endif %}

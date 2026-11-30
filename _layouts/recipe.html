@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<article class="recipe">
+  <h1>{{ page.title }}</h1>
+  {%- if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+  <ul class="facts">
+    {%- if page.serves %}<li><span>Serves</span> {{ page.serves }}</li>{% endif %}
+    {%- if page.time %}<li><span>Time</span> {{ page.time }}</li>{% endif %}
+    {%- if page.meals %}<li><span>Good for</span> {{ page.meals | join: ", " }}</li>{% endif %}
+  </ul>
+
+  <div class="recipe-body">
+    {{ content }}
+  </div>
+
+  <section class="sources">
+    <h2>Sources</h2>
+    {%- if page.sources and page.sources.size > 0 %}
+    <ol>
+      {%- for s in page.sources %}
+      <li>
+        {%- if s.url %}<a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}
+        {%- if s.site %} <span class="muted">— {{ s.site }}</span>{% endif %}
+        {%- if s.note %}<br><span class="muted">{{ s.note }}</span>{% endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- else %}
+    <p class="muted">No sources listed.</p>
+    {%- endif %}
+    <p class="muted small">Written in Claude's own words; see the sources for the originals.</p>
+  </section>
+</article>

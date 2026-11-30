@@ -1,0 +1,12 @@
+{%- comment -%}
+  "Last updated by Claude on DATE": newest of page.updated and the `updated`
+  field of every data file listed in page.data (e.g. data: [meals]).
+{%- endcomment -%}
+{%- assign stamp = page.updated | default: "" | append: "" -%}
+{%- for d in page.data -%}
+  {%- assign u = site.data[d].updated | append: "" -%}
+  {%- if u > stamp -%}{%- assign stamp = u -%}{%- endif -%}
+{%- endfor -%}
+{%- if stamp != "" -%}
+<p class="updated">Last updated by Claude on {{ stamp | date: "%b %-d, %Y" }}</p>
+{%- endif -%}

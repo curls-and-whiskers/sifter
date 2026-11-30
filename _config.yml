@@ -1,0 +1,26 @@
+# Sifter — personal second brain. Built by GitHub Pages (Jekyll) automatically.
+title: Sifter
+description: A calm little second brain.
+baseurl: /sifter
+url: https://curls-and-whiskers.github.io
+timezone: America/Los_Angeles
+markdown: kramdown
+
+collections:
+  recipes:
+    output: true
+    permalink: /eat/recipes/:name/
+
+defaults:
+  - scope: { path: "", type: recipes }
+    values:
+      layout: recipe
+      section: eat
+      crumb: { title: Recipes, url: /eat/recipes/ }
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

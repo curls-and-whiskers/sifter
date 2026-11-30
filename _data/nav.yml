@@ -1,0 +1,16 @@
+# Sidebar + home page. Add a new section by adding an entry here (see CLAUDE.md).
+- title: Home
+  url: /
+  key: home
+- title: Gotta eat
+  url: /eat/
+  key: eat
+  blurb: Meal plans, shopping list, recipes.
+  children:
+    - { title: Breakfast, url: /eat/breakfast/ }
+    - { title: Lunch, url: /eat/lunch/ }
+    - { title: Dinner, url: /eat/dinner/ }
+    - { title: Snack, url: /eat/snack/ }
+    - { title: Misc, url: /eat/misc/ }
+    - { title: Shopping list, url: /eat/shopping/ }
+    - { title: Recipes, url: /eat/recipes/ }

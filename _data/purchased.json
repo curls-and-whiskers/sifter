@@ -1,0 +1,13 @@
+{
+  "updated": "2026-11-30",
+  "purchases": [
+    {
+      "date": "2026-11-28",
+      "store": "Costco",
+      "items": [
+        { "name": "Frozen berries", "qty": "1 bag" },
+        { "name": "Rolled oats" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+---
+layout: default
+title: Home
+updated: 2026-11-30
+---
+<h1 class="hello">Hi. What do you need?</h1>
+<p class="lede">Your little second brain. Tell Claude what changed and it shows up here.</p>
+
+<div class="cards">
+  {%- for item in site.data.nav %}{% if item.url != "/" %}
+  <a class="card" href="{{ item.url | relative_url }}">
+    <span class="card-title">{{ item.title }}</span>
+    {%- if item.blurb %}<span class="card-blurb">{{ item.blurb }}</span>{% endif %}
+  </a>
+  {%- endif %}{% endfor %}
+</div>

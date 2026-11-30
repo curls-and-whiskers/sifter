@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign mt = site.data.meal_types | where: "key", page.meal | first -%}
+<h1>{{ mt.title }}</h1>
+
+<section class="today-box" id="today" aria-live="polite">
+  <p class="today-main">Loading today's plan…</p>
+</section>
+
+<h2 class="week-title" id="week-title">This week</h2>
+<ol class="week" id="week"></ol>
+
+{{ content }}
+
+<script>
+  window.SIFTER_MEAL = {
+    meal: {{ page.meal | jsonify }},
+    phrase: {{ mt.phrase | jsonify }},
+    data: {{ site.data.meals | jsonify }},
+    recipeBase: {{ '/eat/recipes/' | relative_url | jsonify }},
+    recipes: {
+      {%- for r in site.recipes -%}
+      {{ r.slug | jsonify }}: {{ r.title | jsonify }}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    }
+  };
+</script>

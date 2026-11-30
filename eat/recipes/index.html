@@ -1,0 +1,23 @@
+---
+layout: default
+title: Recipes
+section: eat
+crumb: { title: Gotta eat, url: /eat/ }
+updated: 2026-11-30
+---
+<h1>Recipes</h1>
+{%- assign recipes = site.recipes | sort: "title" -%}
+{%- if recipes.size == 0 %}
+<p class="empty">No recipes yet. Ask Claude for one.</p>
+{%- else %}
+<ul class="recipe-list">
+  {%- for r in recipes %}
+  <li>
+    <a href="{{ r.url | relative_url }}">
+      <span class="item-name">{{ r.title }}</span>
+      {%- if r.summary %}<span class="muted small">{{ r.summary }}</span>{% endif %}
+    </a>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endif %}

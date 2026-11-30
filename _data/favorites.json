@@ -1,0 +1,13 @@
+{
+  "updated": "2026-11-30",
+  "meals": [
+    {
+      "name": "Caesar salad with crispy tofu",
+      "recipe": "caesar-salad-crispy-tofu",
+      "items": [
+        { "name": "Caesar salad kit", "qty": "1 bag per lunch", "store": "Target" },
+        { "name": "Extra-firm tofu", "qty": "1 block per 3 lunches", "store": "Target" }
+      ]
+    }
+  ]
+}
