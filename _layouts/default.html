@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="theme-color" content="#F7F5F2">
-  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <meta name="apple-mobile-web-app-title" content="Sifter">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Neuton:ital,wght@0,400;0,700;0,800;1,400&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap">
@@ -13,12 +16,12 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true"></span>Sifter</a>
+    <a class="brand" href="{{ '/' | relative_url }}"><img class="brand-mark" src="{{ '/assets/logo.png' | relative_url }}" alt="" width="34" height="34">Sifter</a>
     <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
   </header>
   <div class="shell">
     <aside class="sidebar">
-      <a class="brand brand--side" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true"></span>Sifter</a>
+      <a class="brand brand--side" href="{{ '/' | relative_url }}"><img class="brand-mark" src="{{ '/assets/logo.png' | relative_url }}" alt="" width="34" height="34">Sifter</a>
       {% include nav.html %}
     </aside>
     <main class="content">

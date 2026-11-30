@@ -22,6 +22,7 @@ eat/...                 page shells (Eat, each meal, shopping, recipes)
 _layouts/ _includes/    templates
 assets/css/site.css     design (lavender #AA9ABA palette; Neuton headings + Figtree body)
 assets/js/sifter.js     mobile menu + "today" meal logic
+assets/*.png, .ico      logo, favicon, iPhone home-screen icon (icon-512.png is the master)
 ```
 
 ## Stable URLs
